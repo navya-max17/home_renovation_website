@@ -262,9 +262,9 @@ section {
     display: grid;
 
     grid-template-columns: repeat(4,1fr);
-    width:100%;
-    align-items: start;
-
+    width:90%;
+    align-items: stretch;
+    margin: 40px auto;
     gap: 25px;
 }
 
